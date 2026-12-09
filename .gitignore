@@ -1,0 +1,6 @@
+.venv/
+.nltk_data/
+.verification/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]

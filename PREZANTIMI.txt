@@ -1,0 +1,57 @@
+SHËNIME PËR PREZANTIMIN ME 5 SLAJDE
+HMM dhe BiLSTM për POS Tagging
+
+SLAJDI 1 — HMM dhe BiLSTM në POS Tagging
+POS Tagging i cakton çdo fjale një kategori gramatikore. E njëjta fjalë mund
+të ndryshojë kategori sipas fjalisë: “a book” ka book si emër, ndërsa “book
+a flight” si folje. HMM është model statistikor probabilistik. BiLSTM është
+rrjet nervor që mëson përfaqësime të fjalëve dhe kontekstit.
+
+SLAJDI 2 — Arkitektura HMM
+“Hidden” u referohet etiketave që duam të zbulojmë. Fjalët janë të dukshme.
+Modeli mëson probabilitetet e fillimit, kalimet ndërmjet etiketave dhe emetimet
+e fjalëve nga etiketat. Kalimi lidhet me etiketën paraardhëse në këtë HMM të
+rendit të parë. Viterbi gjen sekuencën më të mundshme për fjalinë e plotë.
+Emission është P(fjala | etiketa), jo P(etiketa | fjala).
+
+SLAJDI 3 — Arkitektura BiLSTM
+Embedding i kthen fjalët në vektorë që mësohen në trajnim. Një LSTM lexon
+nga fillimi në fund, tjetri nga fundi në fillim. Modeli bashkon këto përfaqësime
+për çdo pozicion. Dense me Softmax jep probabilitetet e etiketave për çdo fjalë.
+Në projekt: embedding me 64 dimensione, 64 njësi LSTM për secilin drejtim dhe
+12 kategori në dalje. “return_sequences=True” ruan një dalje për çdo token.
+
+SLAJDI 4 — Dallimi në përdorimin e kontekstit
+HMM e përshkruan kontekstin përmes kalimeve ndërmjet etiketave fqinje.
+Viterbi megjithatë analizon sekuencën e plotë, prandaj nuk është e saktë
+të themi që HMM nuk përdor kontekst ose se mund të shohë vetëm të kaluarën.
+BiLSTM mëson një përfaqësim të kontekstit para dhe pas çdo fjale, pa e kufizuar
+atë në një çift etiketash fqinje. Fjalitë me book ilustrojnë problemin;
+etiketat NOUN dhe VERB në slajd janë shpjegime gjuhësore, jo matje performance.
+
+SLAJDI 5 — Dallimet në trajnim dhe përdorim
+HMM mëson me numërime dhe vlerësim probabilitetesh. BiLSTM përditëson peshat
+në epoka me gradient dhe backpropagation. HMM zakonisht kërkon më pak burime.
+BiLSTM ka më shumë parametra dhe zakonisht përfiton nga më shumë të dhëna.
+Asnjëra arkitekturë nuk garanton fitore në çdo dataset.
+Në projektin tonë, të dy modelet përdorin UNK për fjalët jashtë fjalorit.
+Kjo e bën të krahasueshëm trajtimin e tyre, por nuk ua mëson automatikisht
+kuptimin ose ndërtimin e brendshëm të fjalëve të reja.
+
+PYETJE TË SHKURTRA PËR USHTRIM
+
+Çfarë mëson HMM?
+Probabilitetet e fillimit, kalimit dhe emetimit.
+
+Pse BiLSTM quhet bidirectional?
+Sepse ka një LSTM për secilin drejtim të leximit.
+
+Pse Dense ka 12 dalje?
+Sepse projekti përdor 12 etiketa Universal POS.
+
+Çfarë dallimi ka Viterbi nga Softmax?
+Viterbi kërkon sekuencën më të mundshme të etiketave në HMM. Softmax jep
+probabilitetet e kategorive për çdo token në BiLSTM-në tonë pa shtresë CRF.
+
+A fiton gjithmonë BiLSTM?
+Jo. Rezultati varet nga të dhënat, parametrat dhe trajnimi.

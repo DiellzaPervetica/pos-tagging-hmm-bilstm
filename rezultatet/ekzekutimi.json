@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "epochs_max": 10,
+  "sentences": 3914,
+  "train": 2500,
+  "validation": 391,
+  "test": 392,
+  "test_tokens": 9350,
+  "tensorflow": "2.20.0",
+  "keras": "3.11.3",
+  "best_bilstm_epoch": 8,
+  "results": [
+    {
+      "Modeli": "HMM",
+      "Accuracy": 0.9211764705882353,
+      "Macro_F1": 0.844110273100453,
+      "Training_s": 0.08797070011496544
+    },
+    {
+      "Modeli": "BiLSTM",
+      "Accuracy": 0.948663101604278,
+      "Macro_F1": 0.8681555323439168,
+      "Training_s": 110.57198080001399
+    }
+  ],
+  "checks": [
+    "sentence split separation",
+    "training-only vocabulary",
+    "prediction alignment",
+    "padding invariant predictions",
+    "padding excluded from loss",
+    "unknown words",
+    "demo label validation"
+  ]
+}

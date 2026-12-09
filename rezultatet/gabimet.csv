@@ -1,0 +1,859 @@
+Fjala,Reale,HMM,BiLSTM,Jashte_fjalorit,Konteksti
+predicated,VERB,NOUN,VERB,True,of congressional action is predicated on an interpretation of
+that,DET,ADP,DET,False,of the appropriations clause that is erroneous and unconstitutional
+erroneous,ADJ,NOUN,ADJ,True,appropriations clause that is erroneous and unconstitutional .
+trading,NOUN,VERB,VERB,False,"if , when trading resumes , the s&p"
+resumes,VERB,NOUN,NOUN,True,"if , when trading resumes , the s&p futures"
+fall,VERB,NOUN,VERB,False,", the s&p futures fall 30 points from the"
+fell,VERB,NUM,VERB,False,quarter ended sept. 30 fell 50 % to 75
+tend,VERB,NOUN,NOUN,True,stadiums tend to redistribute existing wealth
+more,ADJ,ADV,ADJ,False,"community , not create more of it ."
+western,NOUN,ADJ,NOUN,False,western union indeed wanted to
+trading,NOUN,NOUN,VERB,False,the u.s. markets ' trading hours do n't overlap
+mainly,ADV,NUM,ADV,False,"-- many investors , mainly institutions , follow an"
+buying,VERB,NOUN,NOUN,False,an investment strategy of buying and holding a mix
+barometer,NOUN,VERB,NOUN,True,of a broad stock-market barometer such as the s&p
+heating,VERB,NOUN,NOUN,False,the program-trading issue is heating up on capitol hill
+capitol,NOUN,ADJ,NOUN,True,is heating up on capitol hill as it is
+ago,ADP,ADV,ADP,False,'re talking about years ago before anyone heard of
+step,VERB,NOUN,VERB,False,korea are expected to step up their own investments
+up,PRT,ADP,PRT,False,are expected to step up their own investments in
+before,ADP,ADV,ADP,False,he has not said before that the country wants
+forgiven,VERB,NOUN,NOUN,True,wants half the debt forgiven .
+filled,VERB,NOUN,NOUN,True,"added , are `` filled with the solemn intoxication"
+solemn,ADJ,ADJ,NOUN,True,`` filled with the solemn intoxication that comes of
+that,DET,ADP,DET,False,with the solemn intoxication that comes of intricate ritual
+intricate,ADJ,ADJ,NOUN,True,intoxication that comes of intricate ritual faultlessly performed .
+faultlessly,ADV,NOUN,NOUN,True,comes of intricate ritual faultlessly performed . ''
+performed,VERB,VERB,NOUN,False,of intricate ritual faultlessly performed . ''
+fetal,ADJ,ADJ,NOUN,True,funding of research involving fetal tissues will continue on
+divided,VERB,NOUN,VERB,True,house and senate are divided over whether the united
+scenic,ADJ,ADJ,NOUN,True,"not to provide a scenic view , '' says"
+jack,NOUN,ADJ,NOUN,True,"view , '' says jack white , a planner"
+that,ADP,ADP,DET,False,"one survey says that of the 100,000 trained"
+trained,VERB,NOUN,NOUN,True,"that of the 100,000 trained bellringers in england today"
+"40,000",NUM,VERB,NOUN,True,"england today , only 40,000 of them still ring"
+senate-house,ADJ,ADJ,NOUN,True,the senate-house conference committee is used
+disciplinary,ADJ,ADJ,NOUN,True,he said disciplinary proceedings are confidential and
+confidential,ADJ,NOUN,NOUN,True,said disciplinary proceedings are confidential and declined to comment
+financial,ADJ,ADJ,NOUN,False,the insurance and financial services concern said profit
+1.1,NUM,ADJ,NUM,True,for the quarter rose 1.1 % to $ 93.9
+1.19,NUM,VERB,NUM,True,"million , or $ 1.19 a share , compared"
+1.18,NUM,VERB,NUM,True,"million , or $ 1.18 a share , the"
+earlier,ADJ,ADV,ADJ,False,"share , the year earlier ."
+17.4,NUM,ADJ,NUM,True,"months , compared with 17.4 % in september and"
+18.6,NUM,ADJ,NUM,True,% in september and 18.6 % in october 1988
+acts,VERB,NOUN,NOUN,True,"until congress acts , the government has"
+rumored,VERB,NOUN,ADJ,True,other rumored takeover and restructuring candidates
+restructuring,VERB,NOUN,VERB,False,other rumored takeover and restructuring candidates to attract buyers
+up,ADV,PRT,ADV,False,"woolworth , which went up 1 3\/4 to 59"
+avon,NOUN,NUM,NOUN,True,"to 59 1\/2 ; avon products , up 1"
+paramount,NOUN,NUM,NOUN,True,"to 29 1\/4 ; paramount communications , up 2"
+exuded,VERB,NOUN,NOUN,True,"afternoon , both men exuded confidence and seemed to"
+campaigns,NOUN,VERB,NOUN,True,"politicians will launch their campaigns by backing initiatives ,"
+backing,VERB,ADJ,NOUN,True,"launch their campaigns by backing initiatives , says david"
+brigham,NOUN,ADJ,ADJ,True,says david magleby of brigham young university .
+young,NOUN,ADJ,NOUN,False,david magleby of brigham young university .
+accounts,VERB,NOUN,NOUN,False,"residential construction , which accounts for nearly half of"
+nearly,ADV,DET,ADV,False,", which accounts for nearly half of all construction"
+off,ADJ,PRT,PRT,False,"construction spending , was off 0.9 % in september"
+0.9,NUM,ADJ,NUM,True,"spending , was off 0.9 % in september to"
+late,ADJ,ADV,ADJ,False,expected to be delivered late next year or early
+early,ADV,ADJ,ADJ,False,late next year or early in 1991 .
+"225,000",NUM,NOUN,NOUN,True,"payments , about $ 225,000 will be available for"
+reports,NOUN,VERB,NOUN,False,according to reports carried by various news
+export,VERB,NOUN,NOUN,False,n't be allowed to export sugar during the current
+1989-90,NUM,NOUN,NOUN,True,"sugar during the current 1989-90 season , which began"
+may,NOUN,VERB,VERB,False,"season , which began may 1 , and the"
+1990-91,NUM,NOUN,NOUN,True,"1 , and the 1990-91 season so that it"
+season,NOUN,VERB,NOUN,True,", and the 1990-91 season so that it can"
+so,ADP,ADV,ADP,False,and the 1990-91 season so that it can be
+automobile,NOUN,ADJ,NOUN,True,to produce alcohol for automobile fuel .
+54-year-old,ADJ,VERB,VERB,True,"james l. pate , 54-year-old executive vice president ,"
+executive,NOUN,ADJ,NOUN,False,"l. pate , 54-year-old executive vice president , was"
+about,ADV,ADP,ADP,False,had expected to pay about 11 million yen -lrb-
+"77,000",NUM,NOUN,NUM,True,"million yen -lrb- $ 77,000 -rrb- , but fujitsu"
+free,ADV,ADJ,ADJ,False,to do it for free .
+ft-se,NOUN,ADJ,NOUN,True,the average number of ft-se option contracts traded on
+tenfold,ADV,VERB,NOUN,True,exchange has surged nearly tenfold since the contract 's
+launch,NOUN,VERB,NOUN,True,since the contract 's launch in 1984 .
+formerly,ADV,VERB,ADJ,True,"barrett , 40 , formerly executive vice president and"
+chief,NOUN,ADJ,NOUN,False,"executive vice president and chief financial officer , was"
+operating,VERB,NOUN,VERB,False,"named president and chief operating officer , posts which"
+posts,NOUN,VERB,NOUN,False,"chief operating officer , posts which had been vacant"
+vacant,ADJ,NOUN,VERB,True,posts which had been vacant .
+nasty,ADJ,NUM,NOUN,True,"`` nasty innuendoes , '' says"
+that,DET,ADP,ADP,False,case of political corruption that simply does n't exist
+off,ADP,PRT,PRT,False,"appears to be leveling off , latest reports suggest"
+suggest,VERB,NOUN,NOUN,True,"off , latest reports suggest ."
+low-ball,ADJ,ADJ,NOUN,True,the low-ball bids touch on issues
+touch,VERB,NOUN,VERB,True,the low-ball bids touch on issues central to
+central,ADJ,NOUN,NOUN,False,bids touch on issues central to the increasingly tense
+tense,ADJ,ADJ,NOUN,True,central to the increasingly tense trade debate .
+solicitous,ADJ,ADJ,NOUN,True,", he meets a solicitous christian chauffeur who offers"
+christian,ADJ,NOUN,NOUN,True,he meets a solicitous christian chauffeur who offers the
+chauffeur,NOUN,VERB,NOUN,True,meets a solicitous christian chauffeur who offers the hero
+hero,NOUN,ADJ,NOUN,True,chauffeur who offers the hero god 's phone number
+phone,NOUN,ADJ,NOUN,True,the hero god 's phone number ; and the
+sweet,ADJ,NOUN,NOUN,True,"sheep man , a sweet , roughhewn figure who"
+roughhewn,ADJ,NOUN,NOUN,True,", a sweet , roughhewn figure who wears --"
+figure,NOUN,VERB,NOUN,False,"a sweet , roughhewn figure who wears -- what"
+wears,VERB,NOUN,VERB,True,", roughhewn figure who wears -- what else --"
+a,ADJ,DET,DET,False,-- what else -- a sheepskin .
+first-half,ADJ,ADJ,NOUN,True,", chairman , said first-half profit certainly would trail"
+past,ADJ,ADJ,NOUN,False,"certainly would trail the past year 's , primarily"
+passenger-car,NOUN,ADJ,ADJ,True,in the heavy-truck and passenger-car markets .
+88,NUM,ADJ,NUM,True,mr. simmons owns 88 % of valhi inc.
+valhi,NOUN,ADJ,NOUN,True,"owns 88 % of valhi inc. , which in"
+turn,NOUN,PRON,VERB,False,"inc. , which in turn owns two-thirds of nl"
+all,DET,ADV,DET,False,members are worried what all this free food might
+ago,ADV,ADP,ADP,False,"two years ago , the rev. jeremy"
+rev.,NOUN,ADJ,NOUN,True,"years ago , the rev. jeremy hummerstone , vicar"
+great,NOUN,ADJ,NOUN,False,"hummerstone , vicar of great torrington , devon ,"
+up,PRT,ADV,PRT,False,", got so fed up with ringers who did"
+attend,VERB,ADJ,VERB,True,ringers who did n't attend service he sacked the
+picket,NOUN,ADJ,NOUN,True,promptly set up a picket line in protest .
+explosive,ADJ,ADJ,NOUN,True,these early pcs triggered explosive product development in desktop
+desktop,NOUN,ADJ,ADJ,True,explosive product development in desktop models for the home
+nonresidential,ADJ,NUM,ADJ,True,"spending on private , nonresidential construction was off 2.6"
+off,ADJ,PRT,PRT,False,", nonresidential construction was off 2.6 % to an"
+2.6,NUM,ADJ,NUM,True,nonresidential construction was off 2.6 % to an annual
+showing,VERB,NOUN,NOUN,False,billion with no sector showing strength .
+up,PRT,ADV,PRT,False,filing fees to make up for the budget reductions
+all,ADV,DET,DET,False,"`` my stocks are all blue chips , ''"
+compel,VERB,ADJ,VERB,True,that measure could compel taipei 's growing number
+video-viewing,ADJ,NOUN,NOUN,True,growing number of small video-viewing parlors to pay movie
+massive,ADJ,VERB,VERB,True,soviet purchases are so massive that exporters are struggling
+that,ADP,DET,ADP,False,purchases are so massive that exporters are struggling to
+trains,NOUN,NOUN,VERB,True,enough river barges and trains to move the recently
+harvested,VERB,ADJ,VERB,True,to move the recently harvested midwest crop to ports
+loading,VERB,NOUN,NOUN,True,crop to ports for loading onto soviet ships .
+onto,ADP,VERB,NOUN,True,to ports for loading onto soviet ships .
+contra,NOUN,ADJ,NOUN,True,"the contra military command , in"
+sandinista,NOUN,ADJ,NOUN,True,"from honduras , said sandinista troops had launched a"
+rebel,NOUN,ADJ,NOUN,True,major offensive against the rebel forces .
+3.35,NUM,VERB,NUM,True,training wage at $ 3.35 an hour next april
+next,ADP,ADJ,ADJ,False,"$ 3.35 an hour next april , and at"
+3.61,NUM,VERB,NUM,True,", and at $ 3.61 an hour , or"
+invariably,ADV,NOUN,NOUN,True,"`` invariably , those strong periods"
+recessionary,ADJ,ADJ,VERB,True,"economy give way to recessionary environments , '' he"
+established,VERB,NOUN,NOUN,True,when bell established that the berliner patent
+berliner,NOUN,ADJ,ADJ,True,bell established that the berliner patent caveat was registered
+western,NOUN,ADJ,ADJ,False,"edison 's application , western union dropped the lawsuit"
+ago,ADV,ADV,ADP,False,", which three years ago set its sights on"
+sights,NOUN,VERB,NOUN,True,years ago set its sights on japan as an
+afterwards,ADV,VERB,NOUN,True,"shortly afterwards , mr. bush imposed"
+anti-china,ADJ,ADJ,NOUN,True,"imposed a series of anti-china sanctions , including suspension"
+high-level,ADJ,NOUN,ADJ,True,"including suspension of most high-level talks , which could"
+codified,VERB,NOUN,VERB,True,", which could be codified in u.s. congressional legislation"
+comeback,NOUN,ADJ,NOUN,True,diaper services make a comeback amid growing environmental concerns
+amid,ADP,NOUN,NOUN,True,services make a comeback amid growing environmental concerns .
+5.4,NUM,ADJ,NUM,True,234.4 billion after rising 5.4 % in august .
+yet,CONJ,ADV,ADV,False,yet many economists are n't
+about,ADP,ADV,ADP,False,that the economy is about to slip into recession
+lucky,ADJ,NOUN,VERB,True,"now , we 're lucky if after five years"
+out,ADP,PRT,ADP,False,"keep one new ringer out of 10 , ''"
+0.54,NUM,ADJ,NUM,True,with a gain of 0.54 cent to 14.26 cents
+14.26,NUM,ADJ,NUM,True,of 0.54 cent to 14.26 cents .
+1970,NUM,NOUN,NOUN,True,"in 1970 , mr. hahn called"
+in,PRT,ADP,ADP,False,", mr. hahn called in state police to arrest"
+arrest,VERB,ADJ,VERB,True,in state police to arrest student protesters who were
+protesters,NOUN,VERB,NOUN,True,police to arrest student protesters who were occupying a
+deliver,VERB,NOUN,NOUN,True,a contract -rrb- or deliver -lrb- for those who
+underlying,ADJ,ADJ,VERB,False,a quantity of the underlying commodity or financial instrument
+served,VERB,NOUN,VERB,True,"35 , also has served as deputy chief and"
+deputy,NOUN,ADJ,NOUN,True,also has served as deputy chief and chief of
+narcotics,NOUN,ADJ,NOUN,True,and chief of the narcotics unit for the u.s.
+new,NOUN,ADJ,NOUN,False,"the southern district of new york , based in"
+new,NOUN,ADJ,NOUN,False,"hearst , based in new york , put the"
+block,NOUN,VERB,NOUN,False,the paper on the block .
+hardest-hit,ADJ,ADJ,NOUN,True,"in some of the hardest-hit states , including indiana"
+compensation,NOUN,ADJ,ADJ,True,congress could create a compensation program to help such
+encouraging,VERB,ADJ,ADJ,True,the national interest in encouraging new drugs .
+carries,VERB,NUM,NOUN,True,", marie-louise giraud , carries historical significance , both"
+historical,ADJ,NOUN,NOUN,True,"marie-louise giraud , carries historical significance , both as"
+vichy,NOUN,ADJ,NOUN,True,a symbol of the vichy government 's hypocrisy .
+allied,NOUN,ADJ,ADJ,True,"these were allied stores , western union"
+western,NOUN,ADJ,NOUN,False,"were allied stores , western union telegraph , gillett"
+gillett,NOUN,NUM,NOUN,True,"western union telegraph , gillett holdings , sci television"
+out,ADP,PRT,PRT,False,annually on fetal-tissue research out of a total research
+beautiful,ADJ,NOUN,NOUN,True,"lose the bridges ' beautiful , sometimes historic ,"
+new,NOUN,ADJ,NOUN,False,"also in new york , israel silverman"
+israel,NOUN,NUM,NOUN,True,"in new york , israel silverman , an insurance-company"
+insurance-company,NOUN,ADJ,ADJ,True,"israel silverman , an insurance-company lawyer , comments that"
+comments,VERB,NOUN,NOUN,True,"an insurance-company lawyer , comments that program trading ``"
+increases,VERB,NOUN,NOUN,False,"that program trading `` increases volatility , but i"
+banned,VERB,NOUN,VERB,True,think it should be banned .
+premiere,NOUN,ADJ,NOUN,True,its ad in the premiere issue was a one-time
+bar,VERB,ADP,VERB,False,that the u.s. can bar the use of federal
+family-planning,ADJ,ADJ,NOUN,True,of federal funds for family-planning programs that include abortion-related
+that,DET,ADP,DET,False,funds for family-planning programs that include abortion-related services .
+abortion-related,ADJ,ADJ,NOUN,True,family-planning programs that include abortion-related services .
+labor-backed,ADJ,ADJ,NOUN,True,the house approved a labor-backed amendment that would require
+that,DET,ADP,DET,False,approved a labor-backed amendment that would require the transportation
+reject,VERB,ADJ,VERB,True,the transportation department to reject airline acquisitions if the
+purchase,VERB,NOUN,NOUN,False,the person seeking to purchase a carrier had run
+that,DET,ADP,DET,False,or more airlines previously that have filed for protection
+chapter,NOUN,NUM,NOUN,False,protection from creditors under chapter 11 of the federal
+2645.90,NUM,NOUN,NOUN,True,"dow jones industrials 2645.90 , up 0.82 ;"
+up,ADV,ADP,ADV,False,"jones industrials 2645.90 , up 0.82 ; transportation 1206.26"
+0.82,NUM,NOUN,NOUN,True,"industrials 2645.90 , up 0.82 ; transportation 1206.26 ,"
+1206.26,NUM,NOUN,NOUN,True,"up 0.82 ; transportation 1206.26 , up 1.25 ;"
+up,ADV,ADV,ADP,False,"; transportation 1206.26 , up 1.25 ; utilities 220.45"
+220.45,NUM,NOUN,NOUN,True,"up 1.25 ; utilities 220.45 , up 1.26 ."
+up,ADV,ADP,ADP,False,"; utilities 220.45 , up 1.26 ."
+1.26,NUM,NOUN,NOUN,True,"utilities 220.45 , up 1.26 ."
+financial,NOUN,ADJ,ADJ,False,the midwest financial subsidiary banks will continue
+federal,NOUN,ADJ,ADJ,False,"separately , the federal energy regulatory commission turned"
+regulatory,NOUN,ADJ,ADJ,False,", the federal energy regulatory commission turned down for"
+down,PRT,ADV,ADV,False,energy regulatory commission turned down for now a request
+new,NOUN,ADJ,NOUN,False,purchase of ps of new hampshire .
+centennial,NOUN,VERB,NOUN,True,"-lrb- during its centennial year , the wall"
+the,NOUN,DET,DET,False,"its centennial year , the wall street journal will"
+report,VERB,NOUN,VERB,False,wall street journal will report events of the past
+past,ADJ,ADJ,NOUN,False,report events of the past century that stand as
+that,DET,ADP,DET,False,of the past century that stand as milestones of
+stand,VERB,NOUN,VERB,False,the past century that stand as milestones of american
+american,ADJ,ADJ,NOUN,False,stand as milestones of american business history . -rrb-
+index-fund,ADJ,NUM,ADJ,True,", if any , index-fund managers will risk leveraging"
+leveraging,VERB,ADJ,ADJ,True,index-fund managers will risk leveraging performance by owning more
+owning,VERB,NOUN,VERB,True,risk leveraging performance by owning more than 100 %
+more,ADJ,ADV,ADJ,False,leveraging performance by owning more than 100 % exposure
+own,VERB,ADJ,VERB,False,few will want to own less than a 100
+rise,VERB,NOUN,VERB,False,% position should stocks rise . -rrb-
+meaning,VERB,NOUN,VERB,True,"bond collapse , '' meaning that returns are likely"
+decline,VERB,NOUN,VERB,False,returns are likely to decline as the volume of
+shrinks,VERB,NOUN,NOUN,True,volume of junk-bond financings shrinks .
+described,VERB,VERB,NOUN,False,workers described `` clouds of blue
+blue,ADJ,ADJ,NOUN,False,described `` clouds of blue dust '' that hung
+hung,VERB,NOUN,VERB,True,blue dust '' that hung over parts of the
+exhaust,NOUN,ADJ,ADJ,True,"factory , even though exhaust fans ventilated the area"
+better,ADV,ADV,ADJ,False,"still , usx fared better than other major steelmakers"
+more,ADJ,ADV,ADJ,False,"major steelmakers , earning more per ton of steel"
+either,DET,DET,NOUN,False,"of steel shipped than either bethlehem steel corp. ,"
+bethlehem,NOUN,ADJ,NOUN,True,"steel shipped than either bethlehem steel corp. , which"
+54,NUM,ADJ,NUM,True,", which posted a 54 % drop in net"
+inland,NOUN,ADJ,NOUN,True,"net income , or inland steel industries inc. ,"
+plummeted,VERB,VERB,NUM,True,"inc. , whose profit plummeted 70 % ."
+traditionally,ADV,NOUN,NOUN,True,"traditionally , the card has"
+that,ADP,ADP,DET,False,for the irs confirmed that `` there has been
+correspondence,NOUN,ADJ,ADJ,True,`` there has been correspondence mailed about incomplete 8300s
+mailed,VERB,NOUN,NOUN,True,"there has been correspondence mailed about incomplete 8300s ,"
+powerhouse,NOUN,ADJ,NOUN,True,could bring in a powerhouse businessman or another newhouse
+new,NOUN,ADJ,ADJ,False,"knopf to run the new yorker , also owned"
+american,NOUN,ADJ,NOUN,False,"for american express , the promotion"
+much,ADV,ADV,ADJ,False,company expects to get much of the future growth
+knowing,VERB,NOUN,VERB,True,knowing a tasty -- and
+tasty,ADJ,NOUN,NOUN,True,knowing a tasty -- and free --
+meal,NOUN,VERB,NOUN,True,-- and free -- meal when they eat one
+chefs,NOUN,VERB,NOUN,True,the executives gave the chefs a standing ovation .
+standing,ADJ,NOUN,NOUN,False,gave the chefs a standing ovation .
+elaborate,VERB,VERB,ADJ,False,it did n't elaborate .
+bass,NOUN,VERB,NOUN,True,production from australia 's bass strait fields will be
+strait,NOUN,ADJ,NOUN,True,from australia 's bass strait fields will be raised
+"11,000",NUM,NOUN,NUM,True,"will be raised by 11,000 barrels a day to"
+barrels,NOUN,ADP,NOUN,False,"be raised by 11,000 barrels a day to about"
+"321,000",NUM,ADJ,NUM,True,"a day to about 321,000 barrels with the launch"
+first,ADJ,NOUN,NOUN,False,"whiting field , the first of five small fields"
+internal,NOUN,ADJ,ADJ,False,the internal revenue service has threatened
+report,VERB,NOUN,VERB,False,lawyers who fail to report detailed information about clients
+detailed,ADJ,NOUN,NOUN,True,who fail to report detailed information about clients who
+more,ADJ,ADV,ADJ,False,"clients who pay them more than $ 10,000 in"
+growing,ADJ,VERB,VERB,False,is also fueled by growing international interest in japanese
+terminated,VERB,VERB,NOUN,True,", hungary 's parliament terminated a multibillion-dollar river danube"
+multibillion-dollar,ADJ,ADJ,NOUN,True,'s parliament terminated a multibillion-dollar river danube dam being
+danube,NOUN,NOUN,VERB,True,terminated a multibillion-dollar river danube dam being built by
+amin,NOUN,NUM,NOUN,True,", $ 15,000 ; amin jalaalwalikraam , glenham ,"
+"60,000",NUM,NOUN,NUM,True,", n.y. , $ 60,000 ; richard f. knapp"
+deborah,NOUN,NUM,NOUN,True,"and 30-day suspension ; deborah renee martin , st."
+joseph,NOUN,NUM,NOUN,True,", $ 15,000 ; joseph francis muscolina jr. ,"
+palisades,NOUN,NUM,NOUN,True,"francis muscolina jr. , palisades park , n.j. ,"
+that,DET,DET,ADP,False,"that sounds neat , but"
+sounds,VERB,NOUN,NOUN,False,"that sounds neat , but this"
+neat,ADJ,NOUN,NOUN,True,"that sounds neat , but this government"
+harder,ADV,ADJ,ADJ,False,japanese managers believe working harder for less money is
+beautiful,ADJ,NOUN,VERB,True,for less money is beautiful .
+that,DET,ADP,DET,False,wake of the deregulation that began in the late
+1970s,NUM,NOUN,NOUN,True,began in the late 1970s .
+more,ADV,ADJ,ADJ,False,", such as the more profitable pipe and galvanized"
+galvanized,ADJ,ADJ,NOUN,True,"more profitable pipe and galvanized coated sheet , than"
+coated,VERB,NOUN,NOUN,True,"profitable pipe and galvanized coated sheet , than lower-priced"
+lower-priced,ADJ,ADJ,NOUN,True,"coated sheet , than lower-priced structural goods ."
+structural,ADJ,NOUN,ADJ,True,"sheet , than lower-priced structural goods ."
+so,ADV,ADP,ADP,False,"series of 5,000 or so changes is a ``"
+about,ADV,ADP,ADP,False,peal '' and takes about three hours .
+originally,ADV,NOUN,NOUN,True,owner al brownstein originally planned to sell it
+that,DET,DET,ADP,False,"asked , `` is that wholesale or retail ?"
+wholesale,ADJ,NOUN,NOUN,True,", `` is that wholesale or retail ? ''"
+retail,ADJ,NOUN,NOUN,False,is that wholesale or retail ? '' he re-thought
+re-thought,ADJ,VERB,VERB,True,retail ? '' he re-thought the matter .
+showing,VERB,NOUN,VERB,False,among several securities firms showing that its earnings performance
+as,ADP,ADV,ADP,False,`` it 's as if france decided to
+only,ADJ,ADV,ADV,False,france decided to give only french history questions to
+everybody,NOUN,VERB,VERB,True,"class , and when everybody aces the test ,"
+european,ADJ,ADJ,NOUN,True,"kids are good in european history , '' says"
+educational,ADJ,ADJ,NOUN,True,"and founder of an educational research organization , friends"
+worthiness,NOUN,VERB,NOUN,True,the board of their worthiness to run the company
+charged,VERB,NOUN,VERB,True,some researchers have charged that the administration is
+ideological,ADJ,NOUN,NOUN,True,administration is imposing new ideological tests for top scientific
+scientific,ADJ,NOUN,NOUN,True,ideological tests for top scientific posts .
+microphone,NOUN,ADJ,ADJ,True,acquired thomas edison 's microphone patent and then immediately
+claiming,VERB,NOUN,NOUN,True,sued the bell co. claiming that the microphone invented
+microphone,NOUN,ADJ,NOUN,True,co. claiming that the microphone invented by my grandfather
+invented,VERB,NOUN,NOUN,True,"claiming that the microphone invented by my grandfather ,"
+emile,NOUN,NUM,NOUN,True,"by my grandfather , emile berliner , which had"
+princely,ADJ,NOUN,NOUN,True,"to bell for a princely $ 50,000 , infringed"
+infringed,VERB,NOUN,NOUN,True,"princely $ 50,000 , infringed upon western union 's"
+western,NOUN,ADJ,NOUN,False,"50,000 , infringed upon western union 's edison patent"
+headed,VERB,NOUN,NOUN,True,the exchange is `` headed for a real crisis
+guber\/peters,NOUN,ADJ,NOUN,True,'s planned acquisition of guber\/peters entertainment co. for $
+close,VERB,ADJ,VERB,False,million is scheduled to close monday .
+501,NUM,NOUN,NOUN,True,section 501 of the united states
+educational,NOUN,ADJ,VERB,True,united states information and educational exchange act of 1948
+1948,NUM,NOUN,NOUN,True,educational exchange act of 1948 says voice material shall
+thanks,NOUN,NOUN,VERB,True,"-lrb- but now , thanks to the usia 's"
+unclear,ADJ,NOUN,VERB,True,it remains unclear whether the bond issue
+rolled,VERB,NOUN,VERB,True,bond issue will be rolled over .
+over,PRT,ADP,ADP,False,issue will be rolled over .
+abrupt,ADJ,NOUN,NOUN,True,abrupt departures are n't unheard
+unheard,ADJ,VERB,NOUN,True,abrupt departures are n't unheard of within the newhouse
+"1,200",NUM,VERB,VERB,True,"`` we 're gaining 1,200 new customers each week"
+jack,NOUN,ADJ,NOUN,True,"week , '' says jack mogavero of general health"
+general,NOUN,ADJ,NOUN,False,"says jack mogavero of general health care corp. ,"
+later,ADV,ADJ,ADJ,False,"now , 13 years later , mr. lane has"
+full-length,ADJ,ADJ,NOUN,True,his artist in a full-length movie called `` sidewalk
+modern-day,ADJ,ADJ,NOUN,True,of work about a modern-day tramp .
+that,ADP,DET,ADP,False,'s investors service found that investment-grade bonds posted a
+appear,VERB,NOUN,VERB,True,"u.k. and italy , appear to be at the"
+manufacturing,VERB,NOUN,NOUN,False,% indicates that the manufacturing sector is slowing while
+muted,VERB,NOUN,VERB,True,trading was muted in part because of
+all,NOUN,DET,DET,False,of the observance of all saints ' day across
+prefer,VERB,NOUN,VERB,True,he and others prefer to install railings such
+railings,NOUN,DET,NOUN,False,others prefer to install railings such as the ``
+concrete,ADJ,NOUN,NOUN,True,", '' a four-foot-high concrete slab with no openings"
+new,ADJ,ADJ,NOUN,False,"the start-up of its new factory , the company"
+transition,NOUN,ADJ,ADJ,True,carry it through the transition period .
+3.20,NUM,VERB,NUM,True,delivery gold fell $ 3.20 an ounce to $
+377.60,NUM,NOUN,NUM,True,an ounce to $ 377.60 .
+naming,VERB,NUM,NOUN,True,"and chief executive , naming w. james nichol ,"
+clear,ADJ,VERB,ADJ,False,but it is n't clear yet whether the central
+central,ADJ,ADJ,NOUN,False,clear yet whether the central bank will make such
+such,DET,ADJ,ADJ,False,central bank will make such a move .
+round,NOUN,NOUN,VERB,False,gaf trial goes to round three .
+met,VERB,NOUN,NOUN,True,mr. rapanelli met in august with u.s.
+calls,NOUN,VERB,VERB,False,jack hampton had sparked calls for a judicial inquiry
+remarks,NOUN,VERB,NOUN,True,judicial inquiry with his remarks to the press last
+18-year-old,ADJ,ADJ,NOUN,True,weeks after sentencing an 18-year-old defendant to 30 years
+killing,VERB,NUM,NUM,True,in state prison for killing two homosexual men in
+homosexual,ADJ,NOUN,NUM,True,prison for killing two homosexual men in a city
+'82,NUM,ADJ,NOUN,True,the '82 salon is $ 115
+115,NUM,NOUN,NUM,True,'82 salon is $ 115 .
+rushed,VERB,NOUN,NOUN,True,although traders rushed to buy futures contracts
+queuing,VERB,NOUN,VERB,True,`` people are queuing at the door to
+working,VERB,ADJ,NOUN,False,does n't have the working capital to make the
+unsympathetic,ADJ,VERB,VERB,True,commercial banks are very unsympathetic .
+gotta,NOUN,VERB,NOUN,True,`` you gotta have wa '' is
+have,NOUN,VERB,VERB,False,`` you gotta have wa '' is the
+rationed,VERB,NOUN,VERB,True,"how american ballplayers , rationed to two per team"
+fare,VERB,NOUN,NOUN,True,"two per team , fare in japan ."
+buffet,NOUN,ADJ,NOUN,True,a buffet breakfast was held in
+everyday,ADJ,ADJ,VERB,True,drinks are banned to everyday visitors .
+tote,VERB,NOUN,VERB,True,the new carrier can tote as many as four
+as,ADV,ADP,ADV,False,new carrier can tote as many as four cups
+vote,NOUN,VERB,NOUN,False,the union vote to reject the proposed
+pact,NOUN,VERB,NOUN,True,to reject the proposed pact was 230-215 .
+230-215,NUM,NOUN,NOUN,True,the proposed pact was 230-215 .
+recover,VERB,ADJ,VERB,True,banks could seek to recover payments to local authorities
+old,ADJ,NOUN,ADJ,False,"agnew , 55 years old and former chairman of"
+consolidated,NOUN,ADJ,NOUN,True,"and former chairman of consolidated gold fields plc ,"
+out,ADP,PRT,PRT,False,gordon mcgovern was forced out as campbell soup co.
+that,DET,ADP,ADP,False,yet of the power that dorrance family members intend
+intend,VERB,NOUN,VERB,True,that dorrance family members intend to wield in reshaping
+promises,VERB,NOUN,NOUN,True,bush 's legislative package promises to cut emissions by
+basically,ADV,NOUN,NUM,True,10 million tons -- basically in half -- by
+half,DET,NOUN,DET,False,tons -- basically in half -- by the year
+2000,NUM,NOUN,NOUN,True,-- by the year 2000 .
+reasserts,VERB,NOUN,VERB,True,the baker proposal reasserts washington 's intention to
+issue,VERB,NOUN,VERB,False,", the treasury will issue $ 10 billion of"
+29year,ADJ,NOUN,NOUN,True,"$ 10 billion of 29year , nine-month bonds --"
+nine-month,ADJ,NUM,ADJ,True,"billion of 29year , nine-month bonds -- essentially increasing"
+that,DET,ADP,DET,False,current benchmark 30-year bond that was sold at the
+standard,ADJ,ADJ,NOUN,False,"bank once offered a standard passbook savings account ,"
+interest-bearing,ADJ,ADJ,NOUN,True,"certificates of deposit and interest-bearing checking , and staggering"
+staggering,ADJ,ADJ,NOUN,True,"interest-bearing checking , and staggering rates based on the"
+down,ADP,ADV,ADV,False,january platinum was down $ 5.70 an ounce
+5.70,NUM,VERB,NUM,True,platinum was down $ 5.70 an ounce at $
+494.50,NUM,NOUN,NUM,True,an ounce at $ 494.50 .
+marathon,NOUN,ADJ,NOUN,True,operating profit for the marathon oil co. unit to
+1970,NUM,NOUN,VERB,True,not going back to 1970 . ''
+manmade-fiber,ADJ,ADJ,NOUN,True,imports of manmade-fiber sweaters in 1988 totaled
+program-trading,NOUN,ADJ,ADJ,False,the evil deeds of program-trading goblins ?
+old,NOUN,ADJ,ADJ,False,old spaghetti warehouse rose 1
+beginning,NOUN,VERB,NOUN,False,banks in the state beginning in 1991 .
+big,NOUN,ADJ,NOUN,False,the big board 's directors meet
+total,ADJ,ADJ,NOUN,False,"restrictions , but a total ban is n't being"
+big,NOUN,ADJ,NOUN,False,"n't being considered , big board officials say ."
+international,ADJ,NOUN,NOUN,False,help negotiate a new international coffee agreement .
+set,VERB,NOUN,NOUN,False,"although set in japan , the"
+texture,NOUN,VERB,NOUN,True,", the novel 's texture is almost entirely western"
+convenient,ADJ,ADJ,NOUN,True,research stopped when a convenient assertion could be made
+one,NUM,PRON,NOUN,False,one was statewide school reform
+statewide,ADJ,ADJ,NOUN,True,"one was statewide school reform , which"
+educational,ADJ,NOUN,NOUN,True,", which raised overall educational funding and ushered in"
+ushered,VERB,NOUN,NOUN,True,overall educational funding and ushered in a new public
+in,PRT,ADP,ADP,False,educational funding and ushered in a new public spirit
+new,NOUN,ADJ,NOUN,False,"in late new york trading yesterday ,"
+1.8500,NUM,ADJ,NOUN,True,"dollar was quoted at 1.8500 marks , up from"
+up,ADV,ADV,ADP,False,"at 1.8500 marks , up from 1.8415 marks late"
+1.8415,NUM,NOUN,NOUN,True,"marks , up from 1.8415 marks late tuesday ,"
+marks,NOUN,VERB,NOUN,False,", up from 1.8415 marks late tuesday , and"
+143.80,NUM,ADJ,NUM,True,"tuesday , and at 143.80 yen , up from"
+142.85,NUM,ADJ,NUM,True,"yen , up from 142.85 yen late tuesday ."
+alike,ADV,VERB,VERB,True,"all plaintiffs are not alike , it turns out"
+out,PRT,ADP,PRT,False,"alike , it turns out that des defendants marketed"
+that,ADP,DET,ADP,False,", it turns out that des defendants marketed the"
+differently,ADV,NOUN,NOUN,True,defendants marketed the drugs differently and may have offered
+may,VERB,VERB,NOUN,False,the drugs differently and may have offered different warranties
+brisk,ADJ,ADJ,VERB,True,brisk domestic demand due to
+key,ADJ,ADJ,NOUN,False,this raises the key issue : what to
+beneficial,ADJ,ADJ,NOUN,True,suffer serious injuries from beneficial drugs ?
+1950s,NUM,NOUN,NOUN,True,filters in the early 1950s and replaced with a
+1956,NUM,NOUN,NOUN,True,type of filter in 1956 .
+fond,ADJ,NOUN,VERB,True,program traders are fond of predicting that if
+predicting,VERB,NOUN,NOUN,True,traders are fond of predicting that if they are
+blocked,VERB,NOUN,VERB,True,"that if they are blocked in the u.s. ,"
+swelling,VERB,ADJ,ADJ,True,japan 's swelling investment in southeast asia
+southeast,NOUN,ADJ,NOUN,False,'s swelling investment in southeast asia is part of
+uzi-model,ADJ,VERB,NOUN,True,also had discarded their uzi-model arms for the first
+noting,VERB,NOUN,NOUN,True,"department 's actions , noting that rollover crashes account"
+rollover,NOUN,ADJ,NOUN,True,"actions , noting that rollover crashes account for almost"
+account,VERB,NOUN,NOUN,False,noting that rollover crashes account for almost half of
+almost,ADV,DET,ADV,False,rollover crashes account for almost half of all light-truck
+half,DET,NOUN,NOUN,False,crashes account for almost half of all light-truck deaths
+loudest,ADJ,NOUN,NOUN,True,the loudest of these reformers are
+most,ADJ,ADV,ADV,False,but most said the index had
+no,ADV,DET,DET,False,said the index had no more than a minimal
+little,ADJ,ADJ,ADV,False,appears to have had little or no effect on
+fabian,NOUN,ADJ,NOUN,True,"consumers , '' said fabian linden , executive director"
+executive,ADJ,ADJ,NOUN,False,"said fabian linden , executive director of the conference"
+repeatedly,ADV,NOUN,NOUN,True,mcgovern himself had said repeatedly that he intended to
+on,PRT,ADP,ADP,False,he intended to stay on until he reached the
+high-rolling,ADJ,VERB,NOUN,True,"loan association and its high-rolling 43-year-old chairman , thomas"
+43-year-old,ADJ,ADJ,NOUN,True,"association and its high-rolling 43-year-old chairman , thomas spiegel"
+operating,VERB,NOUN,NOUN,False,"in addition , operating results were hit by"
+deputy,NOUN,ADJ,ADJ,True,", the journal 's deputy editorial features editor ,"
+beyond,ADP,ADP,ADV,False,problem here goes well beyond twisting legal doctrine .
+twisting,VERB,ADJ,ADJ,True,here goes well beyond twisting legal doctrine .
+overseas,ADV,NOUN,NOUN,False,heavily in dollar-denominated securities overseas and is currently waiving
+waiving,VERB,ADJ,VERB,True,"overseas and is currently waiving management fees , which"
+yield,NOUN,VERB,NOUN,False,", which boosts its yield ."
+peaked,ADJ,NOUN,NOUN,True,toy maker whose stock peaked at $ 65 a
+1980s,NUM,NOUN,NUM,False,"share in the early 1980s , filed a chapter"
+that,DET,ADP,DET,False,chapter 11 reorganization plan that provides just 1.125 cents
+1.125,NUM,ADJ,NUM,True,plan that provides just 1.125 cents a share for
+include,VERB,VERB,NOUN,False,"possible candidates include susan petersen , president"
+susan,NOUN,ADJ,NOUN,True,"possible candidates include susan petersen , president of"
+ballantine\/del,NOUN,ADJ,NOUN,True,"petersen , president of ballantine\/del rey\/fawcett , random house"
+insisted,VERB,NOUN,NOUN,True,mr. yamamoto insisted that headquarters had n't
+zenith,NOUN,ADJ,NOUN,True,", a subsidiary of zenith electronics corp. , received"
+engaged,VERB,NOUN,NOUN,True,is alleged to have engaged in over 600 deals
+600,NUM,ADJ,ADJ,True,have engaged in over 600 deals valued at over
+valued,VERB,NOUN,NOUN,True,in over 600 deals valued at over # 6
+soured,ADJ,ADJ,NOUN,True,millions of pounds from soured swap deals .
+spend,VERB,NOUN,NOUN,True,"americans today spend $ 15,000 like pocket"
+pocket,NOUN,ADJ,NOUN,True,"spend $ 15,000 like pocket change -- they do"
+much,ADJ,ADV,ADV,False,they do n't think much about it .
+support,NOUN,VERB,VERB,False,then send your support to a savings institution
+that,DET,ADP,DET,False,to a savings institution that has taken a bad
+bottom,ADJ,NOUN,NOUN,False,press and on its bottom line .
+voting,NOUN,ADJ,NOUN,True,% of moleculon 's voting stock and has an
+engage,VERB,NOUN,NOUN,True,when two parties engage in an interest-rate swap
+interest-rate,NOUN,ADJ,NOUN,True,"parties engage in an interest-rate swap , they are"
+betting,VERB,NOUN,VERB,True,"swap , they are betting against each other on"
+such,ADJ,DET,DET,False,such is hardly the case
+down,PRT,ADV,ADP,False,"taylor , who stepped down as chairman , president"
+export,VERB,NOUN,NOUN,False,sets in malaysia and export them to indonesia .
+indonesia,NOUN,NOUN,VERB,True,and export them to indonesia .
+answer,VERB,NOUN,VERB,True,to have program traders answer to an `` uptick
+instituted,VERB,NOUN,NOUN,True,rule '' a reform instituted after the great crash
+great,NOUN,ADJ,ADJ,False,reform instituted after the great crash of 1929 that
+1929,NUM,NOUN,NOUN,True,the great crash of 1929 that protects against stocks
+that,DET,ADP,DET,False,great crash of 1929 that protects against stocks being
+protects,VERB,NOUN,VERB,True,crash of 1929 that protects against stocks being relentlessly
+relentlessly,ADV,ADJ,VERB,True,protects against stocks being relentlessly beaten downward by those
+beaten,VERB,NOUN,ADJ,True,against stocks being relentlessly beaten downward by those seeking
+downward,ADV,NOUN,NOUN,True,stocks being relentlessly beaten downward by those seeking to
+profit,VERB,NOUN,NOUN,False,"by those seeking to profit from lower prices ,"
+namely,ADV,VERB,VERB,True,"from lower prices , namely short sellers ."
+devastating,VERB,NOUN,ADJ,True,the ad was `` devastating '' because it raised
+more,ADV,ADJ,ADJ,False,"a more recent novel , ``"
+norwegian,NOUN,NUM,NOUN,True,"recent novel , `` norwegian wood '' -lrb- every"
+japanese,NOUN,ADJ,ADJ,False,wood '' -lrb- every japanese under 40 seems to
+fluent,ADJ,NOUN,VERB,True,40 seems to be fluent in beatles lyrics -rrb-
+beatles,NOUN,ADJ,NOUN,True,"to be fluent in beatles lyrics -rrb- , has"
+more,ADJ,ADV,ADJ,False,"-rrb- , has sold more than four million copies"
+reorganized,VERB,ADJ,NOUN,True,"receive stock in the reorganized company , which will"
+ranger,NOUN,ADJ,NOUN,True,which will be named ranger industries inc .
+calculate,VERB,NOUN,NOUN,True,analysts calculate cray computer 's initial
+about,ADP,ADV,ADP,False,initial book value at about $ 4.75 a share
+4.75,NUM,VERB,NUM,True,value at about $ 4.75 a share .
+fails,VERB,NOUN,NOUN,True,seed for jail solution fails to take root
+root,NOUN,VERB,NOUN,True,solution fails to take root
+as,ADP,ADV,ADV,False,"1989 , as often as not , the principal"
+first,NOUN,ADJ,ADJ,False,first constitution has signed a
+wfrr,NOUN,ADJ,NOUN,True,a merger agreement with wfrr l.p. and ghkm corp.
+ghkm,NOUN,ADJ,NOUN,True,"with wfrr l.p. and ghkm corp. , under which"
+all,DET,ADV,DET,False,"corp. , under which all of its common shares"
+kensington,NOUN,ADJ,NOUN,True,abbot church in the kensington district of london gives
+wife,NOUN,VERB,NOUN,True,his wife also works for the
+as,ADP,ADV,ADP,False,"for the paper , as did his father ."
+clarence,NOUN,ADJ,ADJ,True,administration 's nomination of clarence thomas to a seat
+blow,NOUN,VERB,NOUN,True,court here received a blow this week when the
+american,NOUN,ADJ,NOUN,False,this week when the american bar association gave mr.
+qualified,ADJ,VERB,VERB,False,"thomas only a `` qualified '' rating , rather"
+evident,ADJ,NOUN,VERB,True,the tension was evident on wednesday evening during
+reciting,VERB,ADJ,NOUN,True,normally an opportunity for reciting platitudes about eternal friendship
+eternal,ADJ,ADJ,NUM,True,for reciting platitudes about eternal friendship .
+subordinated,VERB,NOUN,ADJ,True,23.4 million of senior subordinated debentures .
+"830,000",NUM,ADJ,NUM,True,", initial offering of 830,000 common shares , to"
+dollar-yen,ADJ,NOUN,NOUN,True,`` dollar-yen -lcb- trade -rcb- is
+driving,VERB,ADJ,VERB,False,trade -rcb- is the driving force in the market
+tom,NOUN,ADJ,NOUN,True,"market , '' said tom trettien , a vice"
+banque,NOUN,ADJ,NOUN,True,a vice president with banque paribas in new york
+new,NOUN,ADJ,NOUN,False,"with banque paribas in new york , `` but"
+inquiring,VERB,NOUN,NOUN,True,executive branch officials from inquiring into whether certain federal
+federal,ADJ,ADJ,NOUN,False,inquiring into whether certain federal programs make any economic
+more,ADJ,ADV,ADV,False,economic sense or proposing more market-oriented alternatives to regulations
+regulations,NOUN,NOUN,VERB,True,more market-oriented alternatives to regulations .
+downtown,NOUN,ADJ,NOUN,True,at his company 's downtown headquarters .
+conservative,ADJ,NOUN,NOUN,True,mr. kurland is a conservative and mr. tribe is
+forthcoming,ADJ,ADJ,NOUN,True,the forthcoming maturity in november of
+10-year,NUM,ADJ,ADJ,False,in november of a 10-year japanese government yen-denominated bond
+yen-denominated,ADJ,NOUN,NOUN,True,a 10-year japanese government yen-denominated bond issue valued at
+valued,VERB,NOUN,VERB,True,government yen-denominated bond issue valued at about $ 16
+about,ADV,ADV,ADP,False,bond issue valued at about $ 16 billion has
+diversify,VERB,NOUN,VERB,True,"redeeming the bonds will diversify into dollar-denominated instruments ,"
+dollar-denominated,ADJ,ADJ,NUM,True,"bonds will diversify into dollar-denominated instruments , according to"
+that,DET,ADP,DET,False,classic situation of ads that are true but not
+accurate,ADJ,VERB,VERB,True,but not always fully accurate .
+disruptive,ADJ,NOUN,VERB,True,it has not been disruptive in the markets here
+beaten,VERB,NOUN,VERB,True,is likely to be beaten by institutions seeking better
+high-volume,ADJ,VERB,NOUN,True,"ways to serve their high-volume clients , here or"
+overseas,ADV,ADJ,ADV,False,"clients , here or overseas ."
+garden-variety,NOUN,VERB,VERB,True,"the scammers themselves were garden-variety low lifes , conspicuous"
+conspicuous,ADJ,NUM,ADJ,True,"garden-variety low lifes , conspicuous consumers who wanted big"
+mercedes,NOUN,NUM,NOUN,True,"wanted big houses , mercedes cars , beautiful women"
+beautiful,ADJ,NUM,ADJ,True,", mercedes cars , beautiful women , expensive clothes"
+fizzled,VERB,ADJ,ADJ,True,"lambert connection , a fizzled buy-out rumor ."
+corrected,VERB,NOUN,VERB,True,"identified , they were corrected ."
+million-a-year,ADJ,NOUN,NUM,True,"currently a $ 300 million-a-year business , 900 telephone"
+near,ADP,ADJ,ADP,False,million next year and near $ 2 billion by
+joel,NOUN,ADJ,ADJ,True,"to expand , says joel gross of donaldson ,"
+scientific,ADJ,ADJ,VERB,True,`` when scientific progress moves into uncharted
+moves,VERB,NOUN,NOUN,False,"`` when scientific progress moves into uncharted ground ,"
+myron,NOUN,ADJ,NOUN,True,"applications , '' says myron genel , associate dean"
+associate,NOUN,NUM,ADJ,True,"says myron genel , associate dean of the yale"
+yale,NOUN,ADJ,NOUN,True,associate dean of the yale medical school .
+medical,NOUN,ADJ,NOUN,False,dean of the yale medical school .
+more,ADV,ADJ,ADV,False,this level are also more knowledgeable than they were
+knowledgeable,ADJ,NOUN,ADJ,True,level are also more knowledgeable than they were a
+ago,ADV,ADP,ADP,False,were a few years ago .
+1970s,NUM,NOUN,NOUN,True,"in the 1970s , scientists reported cancer"
+southeast,NOUN,ADJ,NOUN,False,"demand from europe and southeast asia also grew ,"
+due,ADV,ADJ,ADJ,False,"also grew , but due to increasing production at"
+down,ADV,ADV,ADP,False,", overseas sales edged down 2.8 % ."
+2.8,NUM,ADJ,NUM,True,overseas sales edged down 2.8 % .
+no,ADV,DET,ADV,False,the presidency would be no worse off than it
+off,ADP,PRT,PRT,False,would be no worse off than it is now
+corrupt,ADJ,NOUN,NOUN,True,especially helpful in a corrupt scheme you received not
+scheme,NOUN,VERB,NOUN,True,helpful in a corrupt scheme you received not just
+names,NOUN,VERB,NOUN,True,candidates have withdrawn their names from consideration after administration
+views,NOUN,VERB,NOUN,False,asked them for their views on abortion and fetal-tissue
+r.p.,NOUN,ADJ,NOUN,True,following the acquisition of r.p. scherer by a buy-out
+buy-out,ADJ,NOUN,NOUN,False,r.p. scherer by a buy-out group led by shearson
+earlier,ADJ,ADV,ADV,False,"by shearson lehman hutton earlier this year , the"
+gelatin,NOUN,ADJ,NOUN,True,", the maker of gelatin capsules decided to divest"
+non-encapsulating,ADJ,VERB,ADJ,True,of certain of its non-encapsulating businesses .
+single-handedly,ADV,VERB,NOUN,True,show '' may have single-handedly turned around ratings at
+around,PRT,ADP,ADP,False,may have single-handedly turned around ratings at nbc since
+debut,NOUN,VERB,NOUN,True,"at nbc since its debut in 1984 , and"
+huxtable,NOUN,ADJ,NOUN,True,"1984 , and the huxtable family still keeps millions"
+keeps,VERB,ADJ,VERB,True,the huxtable family still keeps millions of viewers laughing
+viewers,NOUN,ADJ,NOUN,True,still keeps millions of viewers laughing thursday night on
+laughing,VERB,NOUN,ADJ,True,keeps millions of viewers laughing thursday night on the
+ringing,NOUN,VERB,NOUN,False,`` ringing does become a bit
+stephanie,NOUN,ADJ,NOUN,True,"obsession , '' admits stephanie pattenden , master of"
+female,NOUN,ADJ,ADJ,False,of england 's best female ringers .
+great,ADJ,ADJ,NOUN,False,"of course , a great deal to do with"
+old,ADJ,NOUN,ADJ,False,"ricken , 52 years old and former president and"
+operating,VERB,NOUN,VERB,False,former president and chief operating officer of toys ``
+us,NOUN,PRON,PRON,False,"toys `` r '' us inc. , and frederick"
+frederick,NOUN,ADJ,NOUN,True,"us inc. , and frederick deane jr. , 63"
+signet,NOUN,ADJ,NOUN,True,"63 , chairman of signet banking corp. , were"
+el,NOUN,ADJ,NOUN,True,"the el paso , texas ,"
+leather,NOUN,ADJ,NOUN,True,of western boots and leather accessories said the preferred
+preferred,VERB,ADJ,VERB,False,leather accessories said the preferred stock would accrue dividends
+accrue,VERB,ADJ,VERB,True,the preferred stock would accrue dividends at a 12
+mae,NOUN,.,NOUN,False,the ginnie mae 9 % securities were
+yielding,VERB,ADJ,ADJ,False,9 % securities were yielding 9.32 % to a
+9.32,NUM,NOUN,NUM,True,% securities were yielding 9.32 % to a 12-year
+12-year,ADJ,ADJ,NOUN,True,9.32 % to a 12-year average life .
+average,NOUN,ADJ,ADJ,False,% to a 12-year average life .
+liquidated,VERB,NOUN,VERB,True,energy partners will be liquidated and shares of the
+distributed,VERB,NOUN,NOUN,True,of the new company distributed to the partnership 's
+insured,VERB,NOUN,ADJ,True,the bonds are insured and triple-a-rated .
+triple-a-rated,ADJ,NOUN,NOUN,True,bonds are insured and triple-a-rated .
+trade,VERB,NOUN,NOUN,False,connecticut banks whose shares trade in the otc market
+otc,NOUN,ADJ,NOUN,True,"shares trade in the otc market , society for"
+2005,NUM,NOUN,NOUN,True,bonds due in 2005 have a 7 1\/2
+sound,VERB,NOUN,NOUN,False,on any financial transaction sound ?
+pet,NOUN,ADJ,ADJ,True,of ingredients in the pet food business as well
+as,ADV,ADP,ADV,False,the pet food business as well as competitive pressures
+',.,PRT,PRT,False,"'ll take ` cosby ' across the street ,"
+2.3,NUM,NOUN,NUM,True,"to cover only the 2.3 million warrants , each"
+exercisable,ADJ,NOUN,NOUN,True,"million warrants , each exercisable for the purchase of"
+following,NOUN,VERB,VERB,False,contracts have gained a following since the 1987 global
+benevolent,ADJ,NOUN,NOUN,True,"approach it with a benevolent , altruistic attitude ,"
+altruistic,ADJ,NUM,NOUN,True,"with a benevolent , altruistic attitude , there will"
+that,DET,DET,ADP,False,"also disclosed that during that period it offered 10,000"
+about,ADV,ADV,ADP,False,"10,000 yen , or about $ 70 , for"
+that,ADP,DET,ADP,False,should be constantly stressed that poland 's farmers mostly
+seasoned,ADJ,NOUN,NOUN,True,"mr. baum , a seasoned marketer who is said"
+marketer,NOUN,VERB,NOUN,True,"baum , a seasoned marketer who is said to"
+pepperidge,NOUN,ADJ,ADJ,True,domestic operations except the pepperidge farm unit .
+so,ADV,ADP,ADP,False,`` so efforts to beat the
+whole,ADJ,ADJ,NOUN,True,the start of the whole process is the key
+-,.,.,NOUN,False,process is the key - someone must fundamentally increase
+fundamentally,ADV,ADJ,VERB,True,key - someone must fundamentally increase or decrease his
+increase,VERB,NOUN,NOUN,False,- someone must fundamentally increase or decrease his ownership
+move,VERB,NOUN,NOUN,False,to make widget prices move .
+program-trading,NOUN,ADJ,NOUN,False,"again and again , program-trading 's critics raise the"
+predict,VERB,NOUN,VERB,True,"of the funding arrangement predict that , based on"
+that,ADP,ADP,DET,False,"the funding arrangement predict that , based on recent"
+originally,ADV,NOUN,NOUN,True,was increased from an originally planned $ 500 million
+that,ADP,DET,ADP,False,reed international plc said that net income for the
+slipped,VERB,NUM,VERB,False,months ended oct. 1 slipped 5 % to #
+new,NOUN,ADJ,NOUN,False,"the commodity exchange in new york , gold for"
+374.20,NUM,VERB,NUM,True,"delivery settled at $ 374.20 an ounce , down"
+down,ADP,ADV,ADP,False,"374.20 an ounce , down 50 cents ."
+that,ADP,DET,ADP,False,department officials say that hhs secretary louis sullivan
+hhs,NOUN,ADJ,NOUN,True,department officials say that hhs secretary louis sullivan will
+acting,ADJ,ADJ,NOUN,True,a letter to the acting director of the national
+national,NOUN,ADJ,ADJ,False,acting director of the national institutes of health .
+aiming,VERB,ADJ,VERB,True,", banks have been aiming packages at the elderly"
+elderly,ADJ,NOUN,NOUN,True,"aiming packages at the elderly , the demographic segment"
+old,ADJ,NOUN,ADJ,False,"stearn , 46 years old , could n't be"
+'s,VERB,PRT,PRT,False,`` this market 's still going through its
+philip,NOUN,ADJ,NOUN,True,"pains , '' said philip puccio , head of"
+handle,VERB,NOUN,VERB,True,for an exchange to handle .
+as,ADV,ADV,ADP,False,`` i 'd just as soon not get into
+as,ADP,ADV,ADP,False,"in third-quarter profit , as improved oil results failed"
+purchasing,VERB,NOUN,VERB,False,"a report by chicago purchasing agents , which precedes"
+purchasing,VERB,NOUN,NOUN,False,which precedes the full purchasing agents ' report that
+report,NOUN,VERB,NOUN,False,full purchasing agents ' report that is due out
+out,ADP,PRT,ADP,False,report that is due out today and gives an
+though,ADP,ADV,ADP,False,"'s export growth , though still continuing , may"
+more,ADV,ADJ,ADJ,False,of a package for more than $ 500 million
+afraid,ADJ,VERB,VERB,True,", and i was afraid i was going to"
+quipped,VERB,NOUN,NOUN,True,", '' the judge quipped in an interview ."
+that,DET,ADP,DET,False,been formed in finland that will carry on waertsilae
+on,PRT,ADP,ADP,False,finland that will carry on waertsilae 's shipbuilding operations
+shipbuilding,NOUN,ADJ,NOUN,True,carry on waertsilae 's shipbuilding operations .
+closed-end,ADJ,NUM,ADJ,True,funds mirrors the `` closed-end fund mania '' of
+narrowly,ADV,VERB,VERB,True,"foot says , when narrowly focused funds grew wildly"
+grew,VERB,NOUN,VERB,True,when narrowly focused funds grew wildly popular .
+wildly,ADV,VERB,VERB,True,narrowly focused funds grew wildly popular .
+that,ADP,DET,ADP,False,temple added that sea containers is still
+back,PRT,ADV,PRT,False,sea containers from buying back its own stock in
+1995,NUM,NOUN,NOUN,True,12 % notes due 1995 fell 9\/32 to 103
+9\/32,NUM,VERB,NUM,True,notes due 1995 fell 9\/32 to 103 3\/8 to
+11.10,NUM,ADJ,NUM,True,103 3\/8 to yield 11.10 % .
+filling,VERB,NOUN,VERB,False,filling out detailed forms about
+spark,VERB,ADJ,ADJ,True,the irs off and spark action against the clients
+cloth,NOUN,NOUN,VERB,True,spurring the move to cloth : diaper covers with
+covers,NOUN,VERB,VERB,False,to cloth : diaper covers with velcro fasteners that
+velcro,NOUN,ADJ,NOUN,True,: diaper covers with velcro fasteners that eliminate the
+that,DET,ADP,DET,False,covers with velcro fasteners that eliminate the need for
+there,DET,ADV,ADV,False,company said it believes there are fewer than 100
+presumably,ADV,VERB,NUM,True,$ 30 million -- presumably the cray-3 price range
+cray-3,NOUN,NOUN,NUM,False,million -- presumably the cray-3 price range .
+load,NOUN,VERB,VERB,False,and a heavy debt load as the automotive industry
+stellar,ADJ,ADJ,NOUN,True,struggling to maintain the stellar credit standing required to
+profitably,ADV,NOUN,NOUN,True,to finance their activities profitably .
+newsstand,NOUN,ADJ,ADJ,True,"the herald , a newsstand paper in a freeway"
+freeway,NOUN,ADJ,NOUN,True,"newsstand paper in a freeway town , was perhaps"
+inevitable,ADJ,VERB,ADJ,True,"town , was perhaps inevitable ."
+silicon,NOUN,ADJ,NOUN,True,firms in california 's silicon valley were financed with
+trading-company,NOUN,ADJ,NOUN,True,valley were financed with trading-company venture capital .
+high,ADJ,NOUN,NOUN,False,'s stock hit a high in 1983 after it
+adam,NOUN,VERB,NOUN,True,"after it unveiled its adam home computer , but"
+plagued,VERB,NOUN,VERB,True,but the product was plagued with glitches and the
+fortunes,NOUN,VERB,NOUN,True,and the company 's fortunes plunged .
+fault,VERB,NOUN,VERB,True,and some investors fault mr. spiegel 's life
+flies,VERB,NOUN,NOUN,True,dollars a year and flies around in columbia 's
+jet,NOUN,ADJ,NOUN,True,around in columbia 's jet planes .
+more,ADV,ADJ,ADJ,False,no one is more unhappy with program trading
+unhappy,ADJ,NOUN,NOUN,True,no one is more unhappy with program trading than
+conn.based,ADJ,NUM,NOUN,True,"for the stamford , conn.based company said operations had"
+magnified,VERB,NOUN,VERB,True,", the loss was magnified by nonrecurring charges totaling"
+nonrecurring,VERB,ADJ,NOUN,True,loss was magnified by nonrecurring charges totaling $ 23.5
+totaling,VERB,NOUN,NUM,True,magnified by nonrecurring charges totaling $ 23.5 million and
+asset-valuation,NOUN,ADJ,NOUN,True,$ 8.2 million in asset-valuation adjustments that he described
+chuck,NOUN,ADJ,NOUN,True,"problem , '' said chuck hurley , vice president"
+enjoyed,VERB,ADJ,VERB,True,while random house has enjoyed spectacular growth and has
+spectacular,ADJ,NOUN,NOUN,True,random house has enjoyed spectacular growth and has smoothly
+smoothly,ADV,VERB,VERB,True,spectacular growth and has smoothly integrated many acquisitions in
+austria,NOUN,VERB,VERB,True,ranged from chile to austria to portugal .
+portugal,NOUN,NOUN,NUM,True,chile to austria to portugal .
+charlie,NOUN,ADJ,ADJ,True,n't the inheritor of charlie chaplin 's spirit .
+scrutinizing,VERB,ADJ,VERB,True,the british also are scrutinizing program trades .
+post,VERB,NOUN,VERB,False,said it expects to post sales in the current
+fiscal,ADJ,ADJ,NOUN,False,sales in the current fiscal year that are ``
+that,DET,ADP,DET,False,the current fiscal year that are `` slightly above
+above,ADJ,ADP,ADP,False,that are `` slightly above '' fiscal 1989 sales
+jump,VERB,NOUN,NUM,True,cray research stock to jump $ 2.875 yesterday to
+38,NUM,NOUN,NUM,True,to close at $ 38 in new york stock
+new,NOUN,ADJ,NOUN,False,at $ 38 in new york stock exchange composite
+may,NOUN,VERB,VERB,False,the march and may contracts rose to fresh
+fresh,ADJ,VERB,VERB,True,may contracts rose to fresh life-of-contract highs of 14.54
+14.54,NUM,ADJ,NUM,True,fresh life-of-contract highs of 14.54 cents and 14.28 cents
+14.28,NUM,ADJ,ADJ,True,of 14.54 cents and 14.28 cents at their best
+white,ADJ,NOUN,NOUN,False,well as the possible white knight role of an
+knight,NOUN,NOUN,ADJ,True,as the possible white knight role of an undisclosed
+great,ADJ,ADJ,NOUN,False,corp. takeover bid for great northern nekoosa corp. as
+some,ADV,DET,DET,False,"some , such as traditional"
+demanding,VERB,NOUN,NOUN,True,out national newspaper advertisements demanding that market regulators ``
+licensed,VERB,NOUN,VERB,True,"university , but later licensed the retin-a to a"
+ohio-based,ADJ,NUM,ADJ,True,"the fairlawn , ohio-based company also said that"
+that,DET,DET,ADP,False,ohio-based company also said that full-year profit from continuing
+full-year,ADJ,ADJ,NOUN,True,company also said that full-year profit from continuing operations
+new,NOUN,ADJ,ADJ,False,"international corp. , the new york-based arm of mitsubishi"
+controlling,VERB,ADJ,ADJ,True,"mitsubishi corp. , bought controlling interest in the glass"
+ronald,NOUN,ADJ,NOUN,True,"a joint venture with ronald bodner , a glass"
+that,ADP,DET,ADP,False,the department previously estimated that durable-goods orders fell 0.1
+durable-goods,NOUN,ADJ,ADJ,True,department previously estimated that durable-goods orders fell 0.1 %
+develops,VERB,NOUN,NOUN,True,sharedata develops and markets low-cost software
+markets,VERB,NOUN,NOUN,False,"sharedata develops and markets low-cost software , peripheral"
+low-cost,ADJ,NOUN,NOUN,True,"sharedata develops and markets low-cost software , peripheral equipment"
+steeper,ADJ,VERB,ADJ,True,the decline was even steeper than in september .
+about,ADV,ADV,ADP,False,"a share , or about $ 1.1 billion ,"
+stepping,VERB,NOUN,VERB,True,"$ 1.1 billion , stepping up the pressure on"
+up,PRT,ADP,ADP,False,"1.1 billion , stepping up the pressure on the"
+publishing,NOUN,VERB,VERB,False,the economics of magazine publishing pretty much require that
+pretty,ADV,ADV,NOUN,False,that you have a pretty solid base '' of
+chief,ADJ,NOUN,NOUN,False,", nl president and chief executive officer , said"
+proposing,VERB,NOUN,VERB,True,the price they were proposing for georgia gulf because
+that,DET,ADP,DET,False,initially planned a transaction that included about $ 250
+about,ADV,ADP,ADP,False,a transaction that included about $ 250 million in
+high-yield,ADJ,ADJ,NOUN,True,a substantial amount of high-yield subordinated debt .
+subordinated,VERB,NOUN,ADJ,True,substantial amount of high-yield subordinated debt .
+best,ADJ,PRON,ADJ,False,the ballpark is at best running even in the
+european,NOUN,ADJ,ADJ,True,likely to parallel the european common market approach .
+common,NOUN,ADJ,ADJ,False,to parallel the european common market approach .
+more-advanced,ADJ,ADJ,NOUN,True,a computer using the more-advanced intel corp. 386 microprocessor
+386,NUM,NOUN,NOUN,True,"the more-advanced intel corp. 386 microprocessor , with four"
+"5,699",NUM,NOUN,NUM,True,"now sells for $ 5,699 , down from $"
+"6,799",NUM,NOUN,NUM,True,", down from $ 6,799 ."
+that,ADP,DET,ADP,False,the government reported that orders for manufactured goods
+manufactured,VERB,ADJ,ADJ,True,reported that orders for manufactured goods were essentially unchanged
+160,NUM,ADJ,ADJ,True,about 160 workers at a factory
+that,DET,ADP,DET,False,workers at a factory that made paper for the
+1950s,NUM,NOUN,NOUN,True,to asbestos in the 1950s .
+bhutto,NOUN,VERB,NOUN,True,pakistan 's bhutto defeated the first no-confidence
+defeated,VERB,VERB,NOUN,True,pakistan 's bhutto defeated the first no-confidence motion
+no-confidence,NOUN,NOUN,ADJ,True,bhutto defeated the first no-confidence motion in the nation
+42-year,ADJ,ADJ,NOUN,True,"in the nation 's 42-year history , surviving the"
+that,DET,ADP,DET,False,", surviving the vote that could have brought down"
+down,PRT,ADP,ADP,False,that could have brought down her 11-month-old government .
+11-month-old,ADJ,VERB,ADJ,True,have brought down her 11-month-old government .
+1989-90,NUM,VERB,VERB,True,its 1989-90 exports were expected to
+total,VERB,ADJ,VERB,False,"exports were expected to total 645,000 tons in contrast"
+"645,000",NUM,NOUN,ADJ,True,"were expected to total 645,000 tons in contrast to"
+contrast,NOUN,NOUN,NUM,True,"total 645,000 tons in contrast to shipments of 1.5"
+featured,VERB,NOUN,NOUN,True,the first two issues featured ads from only a
+general,NOUN,ADJ,ADJ,False,"big advertisers , including general electric and adolph coors"
+adolph,NOUN,ADJ,NOUN,True,"including general electric and adolph coors , but the"
+bumkins,NOUN,ADJ,NOUN,True,"waste management inc. and bumkins international , firms that"
+that,DET,ADP,DET,False,"bumkins international , firms that do n't spend much"
+advertising,VERB,NOUN,NOUN,False,n't spend much money advertising and ca n't be
+relied,VERB,NOUN,VERB,True,and ca n't be relied on to support a
+charge,VERB,NOUN,NOUN,False,now let car buyers charge part or all of
+american,NOUN,ADJ,NOUN,False,"their purchase on the american express card , but"
+differ,VERB,NOUN,NOUN,True,firm and the nasd differ over the meaning of
+univest,NOUN,ADJ,NOUN,True,in a merger with univest corp. of pennsylvania for
+25.50,NUM,VERB,NUM,True,of pennsylvania for $ 25.50 a share .
+that,ADP,DET,ADP,False,those dividend bulls argue that corporations are in the
+over,PRT,ADP,ADP,False,plenty of cash left over after paying dividends and
+after,ADP,ADV,ADP,False,of cash left over after paying dividends and making
+minimum,ADJ,ADJ,NOUN,False,"the minimum unit is $ 100,000"
+forward,ADV,NOUN,VERB,True,but civilization has moved forward since then .
+that,ADP,DET,ADP,False,though some lawyers reported that prospective acquirers were scrambling
+prospective,ADJ,ADJ,NOUN,True,some lawyers reported that prospective acquirers were scrambling to
+perception,NOUN,VERB,NOUN,True,change the world 's perception of american-made cars .
+american-made,ADJ,ADJ,NOUN,True,world 's perception of american-made cars . ''
+that,DET,ADP,DET,False,provision in article ii that requires the president to
+recommendations,NOUN,VERB,NOUN,True,"the president to make recommendations to congress , but"
+subscribers,NOUN,NOUN,VERB,True,"of electronic giveaways to subscribers , such as telephones"
+simultaneously,ADV,VERB,VERB,True,", homelessness is `` simultaneously a housing problem ,"
+housing,NOUN,ADJ,ADJ,True,"is `` simultaneously a housing problem , an employment"
+social,ADJ,ADJ,NOUN,False,", a problem of social disaffiliation , a mental"
+violence,NOUN,NOUN,ADJ,True,"problem , a family violence problem , a problem"
+social,ADJ,ADJ,NOUN,False,"by the cutbacks in social welfare spending , a"
+intimately,ADV,NOUN,NOUN,True,", and a problem intimately connected to the recent"
+connected,VERB,NOUN,VERB,True,and a problem intimately connected to the recent increase
+persons,NOUN,ADJ,NOUN,True,in the number of persons living below the poverty
+living,VERB,NOUN,NOUN,True,the number of persons living below the poverty level
+poverty,NOUN,ADJ,NOUN,True,persons living below the poverty level . ''
+raise,NOUN,VERB,VERB,False,give federal judges a raise .
+bancorp,NOUN,VERB,NOUN,True,mr. jennison said northeast bancorp also fared well because
+favor,VERB,NOUN,NOUN,False,stocks have returned to favor among investors .
+slowly,ADV,VERB,ADJ,True,is now growing very slowly -- if at all
+new,NOUN,ADJ,NOUN,False,"who owns ps of new hampshire , after it"
+proceedings,NOUN,VERB,VERB,True,it emerges from bankruptcy proceedings its rates will be
+new,NOUN,ADJ,NOUN,False,ps of new hampshire shares closed yesterday
+3.75,NUM,NOUN,NUM,True,"closed yesterday at $ 3.75 , off 25 cents"
+off,ADP,ADP,NUM,False,"at $ 3.75 , off 25 cents , in"
+new,NOUN,ADJ,NOUN,False,"25 cents , in new york stock exchange composite"
+page-one,ADJ,NOUN,ADJ,True,your oct. 13 page-one story on the renewed
+renewed,VERB,ADJ,VERB,False,page-one story on the renewed plight of western union
+western,NOUN,ADJ,NOUN,False,the renewed plight of western union says that western
+that,ADP,DET,ADP,False,of western union says that western union had lost
+western,NOUN,ADJ,ADJ,False,western union says that western union had lost its
+down,PRT,ADV,PRT,False,telephone business by turning down alexander graham bell 's
+alexander,NOUN,ADJ,ADJ,True,business by turning down alexander graham bell 's offer
+offer,NOUN,VERB,NOUN,False,alexander graham bell 's offer to it of his
+supposedly,ADV,VERB,VERB,True,"invention , because it supposedly felt that voice communication"
+felt,VERB,VERB,NOUN,True,", because it supposedly felt that voice communication would"
+that,ADP,DET,ADP,False,because it supposedly felt that voice communication would never
+mailing,NOUN,VERB,NOUN,True,asked members in a mailing which cars they would
+in,PRT,ADP,ADP,False,"purchases , buick came in fourth among u.s. cars"
+top,NOUN,ADJ,ADJ,False,cars and in the top 10 of all cars
+that,DET,DET,ADP,False,that way investors can essentially
+typical,ADJ,NOUN,NOUN,True,typical rates in the secondary
+secondary,ADJ,ADJ,NOUN,True,typical rates in the secondary market : 8.60 %
+workable,ADJ,NOUN,VERB,True,`` the concept is workable .
+conduct,VERB,NOUN,NOUN,False,superconductors conduct electricity without resistance when
+that,ADP,DET,ADP,False,they also said that vendors were delivering goods
+delivering,VERB,ADJ,ADJ,True,said that vendors were delivering goods more quickly in
+continuingly,ADV,VERB,VERB,True,due to continuingly high gold prices tied
+uncertainty,NOUN,NOUN,VERB,False,gold prices tied to uncertainty about the u.s. currency
+directed,VERB,ADJ,VERB,True,", investor interest was directed toward oil and mining"
+toward,ADP,NOUN,NOUN,True,investor interest was directed toward oil and mining shares
+fall,VERB,NOUN,VERB,False,dollar is expected to fall or during times of
+for,ADV,ADP,ADP,False,"television commercial , paid for by republican rudolph giuliani"
+republican,NOUN,ADJ,NOUN,True,", paid for by republican rudolph giuliani 's campaign"
+roger,NOUN,ADJ,NOUN,True,"campaign and produced by roger ailes , the master"
+down,ADV,ADV,PRT,False,"ads , really gets down to business ."
+restaurant,NOUN,ADJ,NOUN,True,the restaurant operator said it has
+no.,NOUN,NUM,VERB,True,"fujitsu , japan 's no. 1 computer maker ,"
+that,DET,ADP,DET,False,of the same folks that are major magazine advertisers
+gain,VERB,NOUN,NOUN,False,", was able to gain government acceptance of its"
+costs,VERB,NOUN,NOUN,False,"full page in time costs about $ 120,000 ."
+"120,000",NUM,NOUN,NUM,True,"time costs about $ 120,000 ."
+humble,ADJ,NOUN,NOUN,True,"hara , a `` humble , uncomplaining , obedient"
+uncomplaining,ADJ,NOUN,NOUN,True,"a `` humble , uncomplaining , obedient soul ,"
+obedient,ADJ,NUM,NOUN,True,"humble , uncomplaining , obedient soul , '' as"
+whipping,ADJ,ADJ,NOUN,True,"program trading as a whipping boy , fundamentalist investors"
+fundamentalist,ADJ,NUM,ADJ,True,"a whipping boy , fundamentalist investors stand to gain"
+wooing,VERB,ADJ,ADJ,True,the high ground in wooing small investors for their
+stock-selection,ADJ,ADJ,NOUN,True,investors for their existing stock-selection products .

@@ -1,0 +1,5 @@
+Grupi,Modeli,Tokene,Accuracy
+Jashte_fjalorit,HMM,1140,0.6052631578947368
+Jashte_fjalorit,BiLSTM,1140,0.7447368421052631
+Pa_pare_ne_trajnim,HMM,708,0.6031073446327684
+Pa_pare_ne_trajnim,BiLSTM,708,0.7457627118644068
