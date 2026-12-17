@@ -35,45 +35,7 @@ dhe merr F1 = 0. Kjo e ul mesataren për të dy modelet. Koha e trajnimit dhe
 vlerat mund të ndryshojnë pak në pajisje të tjera.
 
 Dosja `rezultatet/` përmban katër grafikët PNG, tabelat CSV dhe konfigurimin
-e ekzekutimit. Ato gjenden edhe brenda notebook-ut. Nëse e ekzekuton sërish në
-Colab, krahaso rezultatet e reja në notebook; skedarët CSV/PNG të kësaj pakete
-janë eksporti i provës lokale.
-
-## Nisja më e lehtë: Google Colab
-
-1. Hape [Google Colab](https://colab.research.google.com/).
-2. Zgjidh **File → Upload notebook** dhe ngarko `POS_Tagging_HMM_BiLSTM.ipynb`.
-3. Zgjidh **Runtime → Run all**. Duhet internet për bibliotekat dhe dataset-in.
-4. Prit derisa të përfundojë trajnimi. Nuk nevojitet GPU; koha varet nga pajisja.
-5. Lexo tabelat dhe grafikët e katër eksperimenteve. Notebook-u përfundon te pika 9.
-6. Ruaje notebook-un pasi të përfundojë, që rezultatet të jenë të dukshme edhe
-   para prezantimit.
-
-Notebook-u është i pavarur: nuk ke nevojë të ngarkosh skedarë të tjerë në Colab.
-Për provën e parë mund ta ndryshosh `EPOCHS = 10` në `EPOCHS = 2`;
-për rezultatet e prezantimit ktheje në 10 dhe ekzekutoje nga fillimi.
-
-## Në kompjuterin tënd, nëse dëshiron
-
-Në PowerShell, brenda kësaj dosjeje:
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m jupyterlab
-```
-
-Hape notebook-un dhe ekzekuto qelizat sipas rendit. Nëse instalimi i TensorFlow
-nuk përputhet me versionin tënd të Python-it, përdor Colab.
-Qeliza e parë e instalimit nevojitet në Colab; lokalisht mund ta kalosh nëse
-ke instaluar `requirements.txt`.
-
-## Si ta mësosh për prezantim
-
-Fillo me `PREZANTIMI.txt`, pastaj ndiq shpjegimet mbi çdo qelizë në notebook.
-PowerPoint-i `HMM_dhe_BiLSTM.pptx` ka 5 slajde vetëm për arkitekturat dhe dallimet.
-Mëso rrjedhën: **të dhënat → ndarja → trajnimi → parashikimi → vlerësimi**.
-Nuk ke nevojë të implementosh Viterbi ose LSTM nga zero.
+e ekzekutimit. Ato gjenden edhe brenda notebook-ut. 
 
 ## Zgjedhjet që e mbajnë projektin të thjeshtë
 
